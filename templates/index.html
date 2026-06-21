@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stadhuis Darawati — Asisten Layanan Pelanggan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">柿</span>
+      <div>
+        <h1>{{ restaurant.name }}</h1>
+        <p class="tagline">{{ restaurant.tagline }}</p>
+      </div>
+    </div>
+
+    <div class="info-block">
+      <h3>Jam Operasional</h3>
+      <dl>
+        <dt>Senin–Jumat</dt><dd>{{ restaurant.hours.senin_jumat }}</dd>
+        <dt>Sabtu–Minggu</dt><dd>{{ restaurant.hours.sabtu_minggu }}</dd>
+      </dl>
+    </div>
+
+    <div class="info-block">
+      <h3>Kontak</h3>
+      <p>{{ restaurant.address }}</p>
+      <p>{{ restaurant.phone }}</p>
+    </div>
+
+    <div class="info-block">
+      <h3>Layanan Antar</h3>
+      <p>{{ restaurant.delivery }}</p>
+    </div>
+
+    <button id="resetBtn" class="reset-btn">Mulai Percakapan Baru</button>
+  </aside>
+
+  <main class="chat-panel">
+    <header class="chat-header">
+      <div class="status-dot"></div>
+      <div>
+        <h2>Asisten Layanan Pelanggan</h2>
+        <p>Siap membantu Anda seputar menu, reservasi, dan layanan kami</p>
+      </div>
+    </header>
+
+    <div id="chatWindow" class="chat-window">
+      <div class="msg bot">
+        <div class="bubble">
+          Selamat datang di <strong>{{ restaurant.name }}</strong>. Saya adalah asisten layanan pelanggan yang siap membantu Anda mengenai pilihan menu, rekomendasi hidangan, jam operasional, reservasi, maupun layanan antar. Ada yang dapat saya bantu hari ini?
+        </div>
+      </div>
+    </div>
+
+    <div id="typingIndicator" class="typing-indicator hidden">
+      <span></span><span></span><span></span>
+    </div>
+
+    <form id="chatForm" class="chat-input-row">
+      <input
+        type="text"
+        id="messageInput"
+        placeholder="Tulis pertanyaan Anda di sini…"
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="sendBtn">Kirim</button>
+    </form>
+
+    <div class="quick-chips">
+      <button class="chip" data-text="Apa rekomendasi menu pedas?">Rekomendasi pedas</button>
+      <button class="chip" data-text="Ada menu vegetarian apa saja?">Menu vegetarian</button>
+      <button class="chip" data-text="Bagaimana cara reservasi untuk 8 orang?">Cara reservasi</button>
+      <button class="chip" data-text="Berapa jam operasional hari Minggu?">Jam operasional</button>
+    </div>
+  </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

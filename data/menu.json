@@ -1,0 +1,141 @@
+{
+  "restaurant_info": {
+    "name": "Stadhuis Darawati",
+    "tagline": "Cita Rasa Nusantara dalam Setiap Hidangan",
+    "address": "Jl. Ijen No. 45, Malang, Jawa Timur",
+    "phone": "+62 341 555 0123",
+    "hours": {
+      "senin_jumat": "10.00 - 22.00 WIB",
+      "sabtu_minggu": "09.00 - 23.00 WIB"
+    },
+    "reservation_policy": "Reservasi untuk grup di atas 6 orang disarankan dilakukan minimal 1 hari sebelumnya melalui telepon atau form di website.",
+    "delivery": "Tersedia melalui GoFood, GrabFood, dan ShopeeFood dengan radius pengantaran 7 km dari restoran.",
+    "payment_methods": ["Tunai", "Kartu Debit/Kredit", "QRIS", "GoPay", "OVO", "Dana"]
+  },
+  "menu": [
+    {
+      "id": "M001",
+      "category": "Makanan Utama",
+      "name": "Nasi Goreng Senja",
+      "price": 38000,
+      "description": "Nasi goreng dengan bumbu rempah khas, telur mata sapi, ayam suwir, dan kerupuk",
+      "spicy_level": "sedang",
+      "tags": ["populer", "halal", "pedas-sedang"],
+      "allergens": ["telur"]
+    },
+    {
+      "id": "M002",
+      "category": "Makanan Utama",
+      "name": "Rawon Daging Sapi",
+      "price": 45000,
+      "description": "Sup daging sapi dengan kuah hitam khas kluwek, disajikan dengan nasi, tauge, dan sambal",
+      "spicy_level": "rendah",
+      "tags": ["khas jawa timur", "halal", "favorit"],
+      "allergens": []
+    },
+    {
+      "id": "M003",
+      "category": "Makanan Utama",
+      "name": "Ayam Bakar Madu",
+      "price": 42000,
+      "description": "Ayam bakar dengan glaze madu dan rempah, disajikan dengan lalapan dan sambal terasi",
+      "spicy_level": "rendah",
+      "tags": ["halal", "tidak pedas", "cocok untuk anak"],
+      "allergens": []
+    },
+    {
+      "id": "M004",
+      "category": "Makanan Utama",
+      "name": "Soto Ayam Lamongan",
+      "price": 32000,
+      "description": "Soto ayam dengan kuah kuning bening, koya, dan telur rebus",
+      "spicy_level": "rendah",
+      "tags": ["halal", "ringan", "populer"],
+      "allergens": ["telur"]
+    },
+    {
+      "id": "M005",
+      "category": "Vegetarian",
+      "name": "Gado-Gado Senja",
+      "price": 28000,
+      "description": "Sayuran segar rebus dengan bumbu kacang, lontong, dan kerupuk",
+      "spicy_level": "rendah",
+      "tags": ["vegetarian", "halal", "sehat"],
+      "allergens": ["kacang"]
+    },
+    {
+      "id": "M006",
+      "category": "Vegetarian",
+      "name": "Tahu Tempe Bacem",
+      "price": 22000,
+      "description": "Tahu dan tempe bacem manis gurih khas Jawa, disajikan dengan nasi",
+      "spicy_level": "tidak pedas",
+      "tags": ["vegetarian", "vegan", "halal"],
+      "allergens": ["kedelai"]
+    },
+    {
+      "id": "M007",
+      "category": "Pedas",
+      "name": "Ayam Geprek Sambal Bawang",
+      "price": 35000,
+      "description": "Ayam goreng tepung digeprek dengan sambal bawang super pedas",
+      "spicy_level": "sangat pedas",
+      "tags": ["pedas", "halal", "populer"],
+      "allergens": []
+    },
+    {
+      "id": "M008",
+      "category": "Minuman",
+      "name": "Es Teh Tarik",
+      "price": 12000,
+      "description": "Teh tarik dingin dengan sedikit rasa manis karamel",
+      "spicy_level": "tidak pedas",
+      "tags": ["minuman dingin", "halal"],
+      "allergens": ["susu"]
+    },
+    {
+      "id": "M009",
+      "category": "Minuman",
+      "name": "Wedang Jahe Hangat",
+      "price": 15000,
+      "description": "Minuman jahe hangat dengan sereh dan gula merah, cocok untuk cuaca dingin",
+      "spicy_level": "tidak pedas",
+      "tags": ["minuman hangat", "halal", "menyehatkan"],
+      "allergens": []
+    },
+    {
+      "id": "M010",
+      "category": "Penutup",
+      "name": "Es Pisang Ijo",
+      "price": 18000,
+      "description": "Pisang dibalut adonan hijau, disajikan dengan es serut dan sirup merah",
+      "spicy_level": "tidak pedas",
+      "tags": ["dessert", "halal", "manis"],
+      "allergens": ["gluten"]
+    },
+    {
+      "id": "M011",
+      "category": "Penutup",
+      "name": "Klepon Keju",
+      "price": 16000,
+      "description": "Klepon tradisional dengan isian gula merah dan taburan keju parut",
+      "spicy_level": "tidak pedas",
+      "tags": ["dessert", "halal", "manis"],
+      "allergens": ["susu", "gluten"]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Apakah semua menu halal?",
+      "answer": "Ya, seluruh menu di Stadhuis Darawati dijamin halal dan kami menggunakan bahan-bahan pilihan."
+    },
+    {
+      "question": "Apakah ada menu untuk vegetarian?",
+      "answer": "Tersedia beberapa pilihan menu vegetarian seperti Gado-Gado Senja dan Tahu Tempe Bacem."
+    },
+    {
+      "question": "Bagaimana cara reservasi?",
+      "answer": "Reservasi dapat dilakukan melalui telepon di +62 341 555 0123 atau datang langsung ke restoran."
+    }
+  ]
+}
